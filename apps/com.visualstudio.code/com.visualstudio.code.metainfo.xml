@@ -24,8 +24,11 @@
     <content_attribute id="social-info">moderate</content_attribute>
   </content_rating>
   <releases>
-    <release version="1.147.0" date="2026-11-18">
+    <release version="1.148.0" date="2026-11-25">
       <description></description>
+    </release>
+    <release version="1.147.0" date="2026-11-18">
+      <description/>
     </release>
     <release version="1.146.0" date="2026-11-11">
       <description/>

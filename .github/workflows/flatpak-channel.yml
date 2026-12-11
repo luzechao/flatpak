@@ -43,13 +43,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Track latest microsoft/vscode release
-        id: vscode
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 scripts/update_vscode.py
-
       - name: Run custom app updaters (if any)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -96,7 +89,7 @@ jobs:
       - name: Free runner disk space for large Flatpak builds
         run: |
           df -h
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedhostcache/CodeQL || true
           df -h
 
       - name: Checkout main branch
